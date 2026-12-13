@@ -1,0 +1,72 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-13 04:42:18,665 [    INFO] Validating 47 files
+2026-12-13 04:42:19,050 [    INFO] [1/47] sub-Wander-5/sub-Wander-5_image/17a1a050-7c32-4f99-9082-3f7b7b7503c9_external_file_0.avi: OK
+2026-12-13 04:42:19,146 [    INFO] [2/47] sub-Wander-5/sub-Wander-5_image/47091b40-cd8b-4bba-a454-1dbcd126852b_external_file_0.avi: OK
+2026-12-13 04:42:19,235 [    INFO] [3/47] sub-Wander-5/sub-Wander-5_image/980105c0-2ff3-40c6-81f4-3bc8ccdccc5a_external_file_0.avi: OK
+2026-12-13 04:42:19,315 [    INFO] [4/47] sub-Wander-5/sub-Wander-5_image/2a3e6ebf-f914-4833-baba-bd98474cf28d_external_file_0.avi: OK
+2026-12-13 04:42:19,401 [    INFO] [5/47] sub-Wander-5/sub-Wander-5_image/2bb118be-7234-4533-893a-b6d1b2c66d18_external_file_0.avi: OK
+2026-12-13 04:42:19,483 [    INFO] [6/47] sub-Wander-5/sub-Wander-5_image/149283be-e3de-4559-83a1-add0541959c9_external_file_0.avi: OK
+2026-12-13 04:42:19,594 [    INFO] [7/47] sub-Wander-5/sub-Wander-5_image/0a42c938-5512-4543-af76-128e37f64675_external_file_0.avi: OK
+2026-12-13 04:42:19,722 [    INFO] [8/47] sub-Wander-5/sub-Wander-5_image/bb07a523-40de-4836-8eaa-4a93cdc03a94_external_file_0.avi: OK
+2026-12-13 04:42:23,958 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:42:24,593 [    INFO] [9/47] sub-Wander-5/sub-Wander-5_image.nwb: 45 issues
+2026-12-13 04:42:24,664 [    INFO] [10/47] sub-Wander-5/sub-Wander-5_image/3c20b265-da4e-4f6f-ac3b-fdbd3fd37674_external_file_1.avi: OK
+2026-12-13 04:42:24,739 [    INFO] [11/47] sub-Wander-5/sub-Wander-5_image/991baab1-594b-4a66-a882-3d8885911f53_external_file_0.avi: OK
+2026-12-13 04:42:24,812 [    INFO] [12/47] sub-Wander-5/sub-Wander-5_image/70255b13-d2a7-4b0a-8af0-3d84f2b0a3a1_external_file_0.avi: OK
+2026-12-13 04:42:24,891 [    INFO] [13/47] sub-Wander-5/sub-Wander-5_image/70255b13-d2a7-4b0a-8af0-3d84f2b0a3a1_external_file_1.avi: OK
+2026-12-13 04:42:24,966 [    INFO] [14/47] sub-Wander-5/sub-Wander-5_image/49f43a94-22e7-4782-9d15-811c5f6847d4_external_file_0.avi: OK
+2026-12-13 04:42:25,043 [    INFO] [15/47] sub-Wander-5/sub-Wander-5_image/bb07a523-40de-4836-8eaa-4a93cdc03a94_external_file_1.avi: OK
+2026-12-13 04:42:25,121 [    INFO] [16/47] sub-Wander-5/sub-Wander-5_image/81b28f4a-2eec-4f70-8939-f47d4b6dbbb3_external_file_0.avi: OK
+2026-12-13 04:42:25,199 [    INFO] [17/47] sub-Wander-5/sub-Wander-5_image/cf628e11-ad97-4db2-ad25-3b40ebc012ce_external_file_0.avi: OK
+2026-12-13 04:42:25,274 [    INFO] [18/47] sub-Wander-5/sub-Wander-5_image/0a42c938-5512-4543-af76-128e37f64675_external_file_1.avi: OK
+2026-12-13 04:42:25,351 [    INFO] [19/47] sub-Wander-5/sub-Wander-5_image/3c20b265-da4e-4f6f-ac3b-fdbd3fd37674_external_file_0.avi: OK
+2026-12-13 04:42:25,428 [    INFO] [20/47] sub-Wander-5/sub-Wander-5_image/d7fc9627-917e-4981-9d51-f3895ccb61a8_external_file_0.avi: OK
+2026-12-13 04:42:25,503 [    INFO] [21/47] sub-Wander-5/sub-Wander-5_image/97125205-b080-4c38-910b-ac82414068ce_external_file_0.avi: OK
+2026-12-13 04:42:25,583 [    INFO] [22/47] sub-Wander-5/sub-Wander-5_image/c0de6d7d-52dc-44de-859b-1b59a8cc8a45_external_file_0.avi: OK
+2026-12-13 04:42:25,661 [    INFO] [23/47] sub-Wander-5/sub-Wander-5_image/5249945c-6012-42a1-8af7-fd8efd873e46_external_file_0.avi: OK
+2026-12-13 04:42:25,738 [    INFO] [24/47] sub-Wander-5/sub-Wander-5_image/7869c895-1dd5-4601-8260-edabb64063e6_external_file_0.avi: OK
+2026-12-13 04:42:25,810 [    INFO] [25/47] sub-Wander-5/sub-Wander-5_image/74db4220-ba05-4016-be13-65720a9bb760_external_file_1.avi: OK
+2026-12-13 04:42:25,884 [    INFO] [26/47] sub-Wander-5/sub-Wander-5_image/83ea089c-3c84-429a-80a3-4bc163df22ba_external_file_0.avi: OK
+2026-12-13 04:42:25,961 [    INFO] [27/47] sub-Wander-5/sub-Wander-5_image/368e6741-f692-4b19-b27c-da1eefcd8a5f_external_file_1.avi: OK
+2026-12-13 04:42:26,038 [    INFO] [28/47] sub-Wander-5/sub-Wander-5_image/b7f02aad-ed06-487c-8ef4-8f7d2bffe3d8_external_file_0.avi: OK
+2026-12-13 04:42:26,114 [    INFO] [29/47] sub-Wander-5/sub-Wander-5_image/51648363-4210-4b64-a379-bf63c9e11a01_external_file_0.avi: OK
+2026-12-13 04:42:26,195 [    INFO] [30/47] sub-Wander-5/sub-Wander-5_image/89e5d06c-bda2-4e96-8542-202ee9bdaae6_external_file_0.avi: OK
+2026-12-13 04:42:26,273 [    INFO] [31/47] sub-Wander-5/sub-Wander-5_image/74db4220-ba05-4016-be13-65720a9bb760_external_file_0.avi: OK
+2026-12-13 04:42:26,352 [    INFO] [32/47] sub-Wander-5/sub-Wander-5_image/b6595653-f45b-411f-a395-f1a3ed7049ab_external_file_0.avi: OK
+2026-12-13 04:42:26,432 [    INFO] [33/47] sub-Wander-5/sub-Wander-5_image/97125205-b080-4c38-910b-ac82414068ce_external_file_1.avi: OK
+2026-12-13 04:42:26,511 [    INFO] [34/47] sub-Wander-5/sub-Wander-5_image/c851d0a3-136f-48ac-8b56-540a96598aec_external_file_0.avi: OK
+2026-12-13 04:42:26,593 [    INFO] [35/47] sub-Wander-5/sub-Wander-5_image/b70e8071-4181-42bd-aae5-5a7e83884318_external_file_0.avi: OK
+2026-12-13 04:42:26,670 [    INFO] [36/47] sub-Wander-5/sub-Wander-5_image/90d87a2e-ae70-4399-8c03-82a0486f43f2_external_file_0.avi: OK
+2026-12-13 04:42:26,748 [    INFO] [37/47] sub-Wander-5/sub-Wander-5_image/ef29524c-a967-46cd-a9dd-617f631adc28_external_file_0.avi: OK
+2026-12-13 04:42:26,826 [    INFO] [38/47] sub-Wander-5/sub-Wander-5_image/991baab1-594b-4a66-a882-3d8885911f53_external_file_1.avi: OK
+2026-12-13 04:42:26,899 [    INFO] [39/47] sub-Wander-5/sub-Wander-5_image/b7f02aad-ed06-487c-8ef4-8f7d2bffe3d8_external_file_1.avi: OK
+2026-12-13 04:42:26,976 [    INFO] [40/47] sub-Wander-5/sub-Wander-5_image/3c20b265-da4e-4f6f-ac3b-fdbd3fd37674_external_file_2.avi: OK
+2026-12-13 04:42:27,051 [    INFO] [41/47] sub-Wander-5/sub-Wander-5_image/368e6741-f692-4b19-b27c-da1eefcd8a5f_external_file_0.avi: OK
+2026-12-13 04:42:27,130 [    INFO] [42/47] sub-Wander-5/sub-Wander-5_image/0eea3788-ca21-4054-9128-fd5cfeea4740_external_file_0.avi: OK
+2026-12-13 04:42:27,206 [    INFO] [43/47] sub-Wander-5/sub-Wander-5_image/47091b40-cd8b-4bba-a454-1dbcd126852b_external_file_1.avi: OK
+2026-12-13 04:42:27,279 [    INFO] [44/47] sub-Wander-5/sub-Wander-5_image/9290a46b-7b19-452e-8b06-2993eb386af1_external_file_0.avi: OK
+2026-12-13 04:42:27,357 [    INFO] [45/47] sub-Wander-5/sub-Wander-5_image/cf628e11-ad97-4db2-ad25-3b40ebc012ce_external_file_1.avi: OK
+2026-12-13 04:42:27,433 [    INFO] [46/47] sub-Wander-5/sub-Wander-5_image/af0c2d6e-e52e-4fb0-9f22-e223f89978e3_external_file_0.avi: OK
+2026-12-13 04:42:27,509 [    INFO] [47/47] sub-Wander-5/sub-Wander-5_image/59b57c45-4b19-43ea-91b7-a917e7ad66ed_external_file_0.avi: OK
+2026-12-13 04:42:27,786 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 92
+By severity:
+  ERROR: 45
+  INFO: 47
+By validator:
+  dandi: 47
+  nwbinspector: 45
+By standard:
+  DANDI-LAYOUT: 47
+  N/A: 45
+2026-12-13 04:42:27,786 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-04.42.16Z-4239.log
+2026-12-13 04:42:28,596 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-04.42.28Z-6826.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
